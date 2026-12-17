@@ -24,6 +24,7 @@ Joyful Engineer · PMP — off the clock, I preach, write, and compose: author o
 - 📈 Koyfin (market data I use): https://www.koyfin.com/affiliate/koyfin/?via=guangyi
 - Seeking Alpha Premium: https://link.seekingalpha.com/5MCT31T/4G6SHH/ (affiliate link)
 - Kavout (AI stock research): https://www.kavout.com/pricing-plans?fpr=guangyi-b9762c (affiliate link)
+- Stock Analysis: https://stockanalysis.com/pro/?ref=guangyi (affiliate link)
 
 ## ❤️ Support my work
 
